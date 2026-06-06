@@ -1,0 +1,5 @@
+name = "lightroom-look-analyzer"
+compatibility_date = "2026-06-05"
+
+[[plugins]]
+package = "@cloudflare/next-on-pages"
