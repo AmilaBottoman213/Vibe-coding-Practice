@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.wrangler
+.wrangler-logs
+functions
+acquisition_package
+Lightroom Look Analyzer - Acquisition Package
+*.log
+.dev.vars
+.env*
+tsconfig.tsbuildinfo
