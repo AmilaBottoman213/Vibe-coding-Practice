@@ -1,8 +1,15 @@
 node_modules/
 .next/
 out/
+.wrangler/
+.wrangler-logs/
+.vercel/
+.dev.vars
 .env*
 .DS_Store
+tsconfig.tsbuildinfo
 npm-debug.log*
+wrangler-dev.*.log
+next-dev.*.log
 yarn-debug.log*
 yarn-error.log*

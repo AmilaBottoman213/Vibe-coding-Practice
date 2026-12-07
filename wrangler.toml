@@ -1,6 +1,12 @@
 name = "lightroom-look-analyzer"
 compatibility_date = "2026-06-05"
-pages_build_output_dir = ".next"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "out"
 
-[[plugins]]
-package = "@cloudflare/next-on-pages"
+[vars]
+STRIPE_PAYMENT_LINK_URL = "https://buy.stripe.com/your-payment-link"
+
+[[kv_namespaces]]
+binding = "newsletter_subscriptions"
+id = "fd79bdd17f2b483b9f82691c7c4630ec"
+preview_id = "6a3dbd6b9feb407681aabbcc26d36023"
